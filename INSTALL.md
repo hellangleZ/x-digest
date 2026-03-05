@@ -31,12 +31,18 @@ python3 ~/.openclaw/skills/xreader/scripts/xreader.py profile OpenAI --limit 3
 ```bash
 mkdir -p ~/.openclaw/x-digest
 cat > ~/.openclaw/x-digest/groups.txt <<'GROUPS'
-zaobaosg,ChineseWSJ,wangzhian8848,WhiteHouse,TheEconomist,Reuters
-openclaw,vista8,askalphaxiv,dotey,gm8xx8
-LangChain,Victor,tom_doerr,AnthropicAI,teortaxesTex
-omarsar0,bindureddy,GoogleDeepMind,_akhaliq,testingcatalog
-OpenAI,sama,elonmusk,NBA,realDonaldTrump
+# One group per line (comma-separated handles, no @).
+# Keep 3-6 handles per group.
+tech_news_en,ai_research_lab,product_updates
+china_ai_news,china_tech_media,startup_watch
+open_source_ai,ml_engineering,infra_updates
 GROUPS
+```
+
+也可以直接从仓库示例复制：
+
+```bash
+cp /path/to/x-digest/groups.example.txt ~/.openclaw/x-digest/groups.txt
 ```
 
 ## 5) 单批次试跑（推荐）
@@ -112,4 +118,3 @@ systemctl --user status openclaw-x-digest.timer --no-pager
 ```bash
 journalctl --user -u openclaw-x-digest.service -n 200 --no-pager
 ```
-

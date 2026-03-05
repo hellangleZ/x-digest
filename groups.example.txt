@@ -1,0 +1,9 @@
+# One group per line, comma-separated handles (no @).
+# Keep each line to 3-6 handles for stable runtime.
+# Replace these placeholders with the accounts you actually want to track.
+
+tech_news_en,ai_research_lab,product_updates
+china_ai_news,china_tech_media,startup_watch
+open_source_ai,ml_engineering,infra_updates
+company_exec_updates,industry_analyst,devrel_account
+macro_news,policy_watch,market_brief
